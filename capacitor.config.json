@@ -1,0 +1,8 @@
+{
+  "appId": "com.lottogrid.analyzer",
+  "appName": "로또 그리드 분석기",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
